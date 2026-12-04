@@ -60,6 +60,7 @@ OpenCode, Codex CLI, Hermes, and compatible runtimes).
 - **`ISOBATH-APPROACH.md`** — scaled-vs-display rounding mismatch +
   boundary two-step hunting for lending/vault protocols.
 - **`CLEAN-ROOM-POC.md`** — prove contract bugs without executing cloned code.
+- **`BOTH-BRANCH-POC.md`** — prove a bug on the vulnerable branch and its absence on the fixed branch, control passing on both.
 - **`MITIGATION-HUNT.md`** — trace the full flow and kill mitigated findings
   before they waste a submission.
 
